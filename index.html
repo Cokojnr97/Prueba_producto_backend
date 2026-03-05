@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión de Ventas Diarias</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<h1>Sistema de Gestión de Ventas Diarias</h1>
+
+<section class="main-container">
+    <div class="column left-column">
+        <h2>Registro de Vendedor</h2>
+        <div>   
+            <label for="vendedor">Nombre del Vendedor:</label>
+            <input type="text" id="vendedor" name="vendedor">
+            <br><br>
+            <label for="cantidadVentas">Cantidad de Ventas a Registrar:</label>
+            <input type="number" id="cantidadVentas" name="cantidadVentas">
+            <br><br>
+            <button id="btnRegistrar" onclick="registrarVenta()">Registrar Ventas</button>
+        </div>
+
+        <h2>Registro de Ventas</h2>
+        <div>
+            <label for="tipoProducto">Tipo de Producto (A: Tecnología, B: Hogar, C: Ropa):</label>
+            <input type="text" id="tipoProducto" name="tipoProducto">
+            <br><br>
+            <label for="valorProducto">Valor del Producto:</label>
+            <input type="number" id="valorProducto" name="valorProducto">
+            <br><br>
+            <button id="btnAnadir" onclick="añadirVenta()">Añadir Venta</button>
+        </div>
+    </div>
+
+    <div class="column right-column">
+        <h2>Menú Interactivo</h2>
+        <div>   
+            <button onclick="consultarTotalVendido()">Consultar Total Vendido</button>
+            <p id="resultadoTotal"></p>
+            <button onclick="consultarComision()">Consultar Comisión</button>
+            <p id="resultadoComision"></p>
+            <button onclick="verResumenCompleto()">Ver Resumen Completo del Día</button>
+            <div id="resumenDelDia"></div>
+            <br>
+            <button id="btnFinalizar" onclick="finalizarPrograma()">Finalizar Programa</button>
+        </div>
+    </div>
+</section>  
+<script src="js/funciones.js"></script>
+</body>
+</html>
